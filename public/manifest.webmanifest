@@ -1,0 +1,10 @@
+{
+  "name": "Subham Kumar — AI & ML student portfolio",
+  "short_name": "Subham Kumar",
+  "description": "Subham Kumar, B.Sc. AI & ML student from Ranchi.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f4f1",
+  "theme_color": "#f7f4f1",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
